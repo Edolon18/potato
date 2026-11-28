@@ -1,0 +1,17 @@
+{
+  "name": "roblox-chess-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "HTTP backend for a Roblox executor chess client with Stockfish and private rooms",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "chess.js": "1.4.0",
+    "express": "^5.1.0"
+  }
+}
